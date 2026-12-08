@@ -23,8 +23,8 @@ ENVIRONMENTS: dict[str, str] = {
 }
 
 STREAM_ENVIRONMENTS: dict[str, str] = {
-    "prod": "wss://prod.stream.btdx.io",
-    "sandbox": "wss://sandbox.stream.btdx.io",
+    "prod": "wss://prod.ws.btdx.io",
+    "sandbox": "wss://sandbox.ws.btdx.io",
 }
 
 
